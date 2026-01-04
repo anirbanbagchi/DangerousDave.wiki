@@ -1,4 +1,4 @@
-# 🍺 BrewMaster (`brewmaster.py`)
+# 🍺 BrewMaster
 
 **BrewMaster** is a safe, user-friendly Homebrew upgrade helper for macOS.  
 It improves on `brew upgrade` by giving you **clear visibility**, **confirmation prompts**, and **dry‑run support**, so you always know *what* will be upgraded *before* anything changes.
