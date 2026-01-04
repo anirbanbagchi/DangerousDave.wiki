@@ -1,4 +1,4 @@
-# all_python.py — Python Installation Scanner & Switcher (macOS + Windows)
+# All Python — Python Installation Scanner & Switcher (macOS + Windows)
 
 `all_python.py` is a small, self-contained CLI utility that **scans your machine for Python installations**, shows them in a clean table (version, architecture, pip availability, vendor, aliases, location), and optionally lets you:
 
