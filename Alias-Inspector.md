@@ -1,6 +1,4 @@
-# Alias Inspector
-
-A cross-shell utility for discovering, normalizing, and tracing **user-defined shell aliases** across `zsh` and `bash`.
+**AliasInspector** is cross-shell utility for discovering, normalizing, and tracing **user-defined shell aliases** across `zsh` and `bash`.
 
 ---
 
