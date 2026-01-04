@@ -206,3 +206,9 @@ Centralized ANSI color and style definitions used throughout output rendering.
 - Include shell functions
 - CLI flags (`--shell`, `--json`, `--no-color`)
 - Interactive TUI mode
+
+---
+
+## License
+
+MIT License
