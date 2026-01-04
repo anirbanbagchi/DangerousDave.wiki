@@ -51,7 +51,7 @@ If you like tools that *show you what’s going to happen before it happens*, yo
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/mac_utilities.git
+   git clone https://github.com/anirbanbagchi/mac_utilities.git
    cd mac_utilities
    ```
 
