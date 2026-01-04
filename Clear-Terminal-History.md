@@ -1,6 +1,6 @@
 # 🧹 Clear Terminal History
 
-Clear Terminal History is a simple, interactive **macOS shell history management utility** that lets you **view and permanently clear** your terminal history for **Zsh** and **Bash**—safely and intentionally.
+**ClearTerminalHistory** is a simple, interactive **macOS shell history management utility** that lets you **view and permanently clear** your terminal history for **Zsh** and **Bash**—safely and intentionally.
 
 This tool is useful when you want to:
 - Remove sensitive commands from shell history
