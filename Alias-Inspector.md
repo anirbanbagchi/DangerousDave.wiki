@@ -1,4 +1,4 @@
-# Alias Inspector
+# 🧠 Alias Inspector
 
 **AliasInspector** is cross-shell utility for discovering, normalizing, and tracing **user-defined shell aliases** across `zsh` and `bash`.
 
