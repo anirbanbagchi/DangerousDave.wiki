@@ -1,6 +1,6 @@
 # 🧭 PATH Inspector
 
-`paths.py` is a **PATH analysis + cleanup assistant** for macOS/Linux that helps you understand (and safely fix) your shell `PATH`.
+**Paths** is a **PATH analysis + cleanup assistant** for macOS/Linux that helps you understand (and safely fix) your shell `PATH`.
 
 It provides:
 - A readable report of your `PATH` entries
