@@ -188,5 +188,3 @@ PRs welcome. Ideas:
 - Add Linux support (paths, vendors, architecture detection)
 - Detect `pyenv` versions more explicitly
 - Improve deduping and wrapper/shim detection
-
----
