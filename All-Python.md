@@ -1,6 +1,6 @@
 # All Python — Python Installation Scanner & Switcher (macOS + Windows)
 
-**All Python** is a small, self-contained CLI utility that **scans your machine for Python installations**, shows them in a clean table (version, architecture, pip availability, vendor, aliases, location), and optionally lets you:
+**AllPython** is a small, self-contained CLI utility that **scans your machine for Python installations**, shows them in a clean table (version, architecture, pip availability, vendor, aliases, location), and optionally lets you:
 
 - **Switch your default `python` / `python3`** (via shell profile aliases on macOS, PowerShell profile functions on Windows)
 - **Remove a selected Python version** (with safety guardrails to avoid deleting system/protected/active Python)
