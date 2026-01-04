@@ -1,6 +1,6 @@
 # 💽 Drive Size Explorer
 
-`drive_size.py` is a fast, single-pass **disk usage analysis tool** that scans a drive or directory and reports the **largest files and folders by cumulative size**.
+**DriveSize** is a fast, single-pass **disk usage analysis tool** that scans a drive or directory and reports the **largest files and folders by cumulative size**.
 
 It’s designed to answer one simple question quickly:
 
