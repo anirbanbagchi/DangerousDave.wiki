@@ -190,7 +190,3 @@ PRs welcome. Ideas:
 - Improve deduping and wrapper/shim detection
 
 ---
-
-## License
-
-Choose a license for your repo (MIT is common for small utilities). If you want, I can generate `LICENSE` too.
